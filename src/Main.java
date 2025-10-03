@@ -18,5 +18,9 @@ public class Main {
         System.out.println(a.findFreeBlock(2,9));
         System.out.println(a.findFreeBlock(2,20));
 
+//        AppointmentBook b = new AppointmentBook(schedule);
+//        b.printPeriod(4);
+//        System.out.println(b.makeAppointment(2,4,22));
+//        b.printPeriod(4);
     }
 }
