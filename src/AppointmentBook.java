@@ -14,12 +14,14 @@ public class AppointmentBook {
             {
                 block++;
                 if(block == duration) {
-                    return i-duration + 1;
-                } else{
-                    block = 0;}
-                return -1;
+                    return i-block + 1;
+                }
             }
-        return 0;
+            else {
+                block = 0;
+            }
+
+        return -1;
     }
 
     private void reserveBlock(int period, int startMinute, int duration) {
@@ -38,7 +40,7 @@ public class AppointmentBook {
         int period = 2;
         while (period < 5) {
             System.out.println("Period: " + period);
-            b.printPeriod(period);
+//            b.printPeriod(period);
             period++;
         }
         for (int i = startPeriod; i <= endPeriod; i++) {
@@ -47,7 +49,6 @@ public class AppointmentBook {
                 reserveBlock(i, freeBlock, duration);
                 return true;
             }
-            return false;
         }
         return false;
     }
